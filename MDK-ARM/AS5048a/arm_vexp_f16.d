@@ -1,0 +1,16 @@
+as5048a\arm_vexp_f16.o: ..\Drivers\CMSIS\DSP\Source\FastMathFunctions\arm_vexp_f16.c
+as5048a\arm_vexp_f16.o: ..\Drivers\CMSIS\DSP\Include\dsp/fast_math_functions_f16.h
+as5048a\arm_vexp_f16.o: ..\Drivers\CMSIS\DSP\Include\arm_math_types_f16.h
+as5048a\arm_vexp_f16.o: ..\Drivers\CMSIS\DSP\Include\arm_math_types.h
+as5048a\arm_vexp_f16.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+as5048a\arm_vexp_f16.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+as5048a\arm_vexp_f16.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+as5048a\arm_vexp_f16.o: E:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+as5048a\arm_vexp_f16.o: E:\Keil5\ARM\ARMCC\Bin\..\include\math.h
+as5048a\arm_vexp_f16.o: E:\Keil5\ARM\ARMCC\Bin\..\include\float.h
+as5048a\arm_vexp_f16.o: E:\Keil5\ARM\ARMCC\Bin\..\include\limits.h
+as5048a\arm_vexp_f16.o: ..\Drivers\CMSIS\DSP\Include\arm_math_memory.h
+as5048a\arm_vexp_f16.o: ..\Drivers\CMSIS\DSP\Include\dsp/none.h
+as5048a\arm_vexp_f16.o: ..\Drivers\CMSIS\DSP\Include\dsp/utils.h
+as5048a\arm_vexp_f16.o: ..\Drivers\CMSIS\DSP\Include\dsp/fast_math_functions.h
+as5048a\arm_vexp_f16.o: ..\Drivers\CMSIS\DSP\Include\dsp/basic_math_functions.h

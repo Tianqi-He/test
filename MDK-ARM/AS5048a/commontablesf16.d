@@ -1,0 +1,13 @@
+as5048a\commontablesf16.o: ..\Drivers\CMSIS\DSP\Source\CommonTables\CommonTablesF16.c
+as5048a\commontablesf16.o: ..\Drivers\CMSIS\DSP\Source\CommonTables\arm_common_tables_f16.c
+as5048a\commontablesf16.o: ..\Drivers\CMSIS\DSP\Include\arm_math_types_f16.h
+as5048a\commontablesf16.o: ..\Drivers\CMSIS\DSP\Include\arm_math_types.h
+as5048a\commontablesf16.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+as5048a\commontablesf16.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+as5048a\commontablesf16.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+as5048a\commontablesf16.o: E:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+as5048a\commontablesf16.o: E:\Keil5\ARM\ARMCC\Bin\..\include\math.h
+as5048a\commontablesf16.o: E:\Keil5\ARM\ARMCC\Bin\..\include\float.h
+as5048a\commontablesf16.o: E:\Keil5\ARM\ARMCC\Bin\..\include\limits.h
+as5048a\commontablesf16.o: ..\Drivers\CMSIS\DSP\Source\CommonTables\arm_const_structs_f16.c
+as5048a\commontablesf16.o: ..\Drivers\CMSIS\DSP\Source\CommonTables\arm_mve_tables_f16.c

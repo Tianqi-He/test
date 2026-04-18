@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "pwm.h": "c",
+        "my_adc.h": "c",
+        "tim.h": "c",
+        "pid_control.h": "c",
+        "table.h": "c",
+        "my_foc.h": "c"
+    }
+}
